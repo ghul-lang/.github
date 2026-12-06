@@ -8,8 +8,8 @@ ghūl is a general-purpose, statically typed language that targets native execut
 use default
 
 union Shape is
-    CIRCLE(radius: double);
-    SQUARE(side: double);
+    CIRCLE(radius: double)
+    SQUARE(side: double)
 si
 
 area(s: Shape) -> double =>
@@ -46,7 +46,7 @@ Issues for every repository here are tracked in [ghul](https://github.com/ghul-l
 | [ghul-llvm](https://github.com/ghul-lang/ghul-llvm) | the assembler, optimizer and linker the compiler runs for a native build, built from LLVM and LLD |
 | [ghul-vsce](https://github.com/ghul-lang/ghul-vsce) | the Visual Studio Code extension, and its language server, also on npm as `@ghul/language-server` |
 | [ghul-debug](https://github.com/ghul-lang/ghul-debug) | an early debugger for .NET programs in Visual Studio Code |
-| [ghul-mcp](https://github.com/ghul-lang/ghul-mcp) | an MCP server that answers questions about ghūl code, for AI coding agents |
+| [ghul-mcp](https://github.com/ghul-lang/ghul-mcp) | an MCP server that answers questions about ghūl code |
 | [ghul-test](https://github.com/ghul-lang/ghul-test) | a snapshot-based integration test runner |
 | [ghul-testing](https://github.com/ghul-lang/ghul-testing) | a unit test runner and assertions |
 | [ghul-raster](https://github.com/ghul-lang/ghul-raster) | draws PNG images from ghūl, with no native graphics library |
